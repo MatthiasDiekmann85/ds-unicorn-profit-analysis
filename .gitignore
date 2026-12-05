@@ -1,0 +1,16 @@
+/data/extracts/
+/docs/review/
+/notebooks/Unicorn_Export.ipynb
+/archive/notebooks/Erster_Versuch.ipynb
+/archive/
+/notebooks/
+/presentation/tableau/
+/presentation/handout/*.docx
+/data/processed/
+/results/sql/
+/results/spreadsheets/
+.env
+.env.*
+*.pem
+*.p12
+*.pfx
