@@ -1,33 +1,27 @@
-# Unicorn Store – Profitanalyse der Gruppe
+# Unicorn Store – Warum der Store im Weihnachtsgeschäft Verlust machte
 
-[Gemeinsame Präsentation auf Tableau Public öffnen](https://public.tableau.com/views/Unicorn_17537098370850/Unicorn) · [Handout der Gruppe (PDF)](presentation/handout/Unicorn_Handout.pdf)
+[Interaktive Profitanalyse auf Tableau Public öffnen](https://public.tableau.com/views/Unicorn_17537098370850/Unicorn) · [Handout zur Analyse (PDF)](presentation/handout/Unicorn_Handout.pdf)
 
-Im Dezember 2018 machte der Unicorn Store trotz Weihnachtsgeschäft Verlust. In unserem Gruppenprojekt haben wir die Verkäufe mit SQL, Tabellenkalkulation und Tableau untersucht. Die Tableau-Story war zugleich unsere gemeinsame Präsentation.
+Im Dezember 2018 machte der Unicorn Store trotz Weihnachtsgeschäft Verlust. Wir haben die Verkaufspositionen mit SQL, einer Tabellenkalkulation und Tableau untersucht. Unsere Frage war, welche Kundensegmente und Rabatte den Monatsverlust erklären und wo der Vertrieb ansetzen kann.
 
 ## Wo entstand der Verlust?
 
 | Ausschnitt im Dezember 2018 | Gewinn in Geldeinheiten |
 |---|---:|
 | Gesamter Store | −7.339 |
-| Segment Corporate | −8.021 |
-| Positionen mit mehr als 40 % Rabatt | −16.151 |
+| Firmenkunden (Segment Corporate) | −8.021 |
+| Verkaufspositionen mit mehr als 40 % Rabatt | −16.151 |
 
-Allein das Corporate-Segment verlor mehr als der Store insgesamt. Die übrigen Segmente glichen zusammen einen Teil dieses Verlusts aus. Der Blick auf die Rabatte grenzt die Untersuchung weiter ein: Wenige hochpreisige, stark rabattierte Positionen fielen besonders ins Gewicht. Segment und Rabattgruppe überschneiden sich, deshalb lassen sich die beiden Beträge nicht addieren.
+Allein bei den Firmenkunden war der Verlust größer als im gesamten Store. Die übrigen Segmente glichen einen Teil davon aus. Besonders ins Gewicht fielen wenige hochpreisige, stark rabattierte Positionen. Ein Verkauf an einen Firmenkunden kann zugleich stark rabattiert sein. Die Verlustbeträge der beiden Gruppen lassen sich deshalb nicht addieren.
 
-## Welche Entscheidung folgt daraus?
+## Empfehlung für den Vertrieb
 
-In der Story sind wir vom Monatsverlust über Umsatz und Rabatte zu Segmenten und einzelnen Verkäufen gegangen. Unsere Empfehlung war, bei hohen Rabatten den erwarteten Gewinn pro Position sichtbar zu machen und verlustbringende Angebote vor der Freigabe zu prüfen. Damit erhält der Vertrieb einen konkreten Anlass, bei einem einzelnen Angebot einzugreifen.
+Bei hohen Rabatten sollte der Vertrieb bereits im Angebot sehen, welcher Gewinn pro Position zu erwarten ist. So kann er eine verlustbringende Position prüfen, bevor er den Rabatt freigibt. In der Tableau-Story lässt sich unser Weg vom Monatsergebnis bis zu einzelnen Verkäufen nachvollziehen.
 
-## Datenquelle
+[![Vorschau der Tableau-Story zur Profitanalyse](results/figures/tableau-story.png)](https://public.tableau.com/views/Unicorn_17537098370850/Unicorn)
 
-Die Gruppe verwendete die im Kurs *Basic and Intermediate SQL* bereitgestellten Unicorn-Store-Verkaufsdaten. Sie sind eine für den Kurs bearbeitete Fassung des [Tableau-Beispieldatensatzes Sample – Superstore](https://help.tableau.com/current/pro/desktop/en-gb/find_good_datasets.htm).
+## Datenquelle und eigene Auswertung
 
-Die Beträge beziehen sich auf die in Tableau und der Tabellenkalkulation verwendete Fassung mit 9.994 Positionen. Der SQL-Export enthält 9.997 Zeilen. Die drei zusätzlichen Zeilen sind im vorhandenen Abgleich keinem konkreten Verkauf zugeordnet.
+Wir haben eine bearbeitete Fassung des [Tableau-Beispieldatensatzes Sample – Superstore](https://help.tableau.com/current/pro/desktop/en-gb/find_good_datasets.htm) ausgewertet. Die Beträge oben beruhen auf den 9.994 Verkaufspositionen in Tableau und der Tabellenkalkulation. Der SQL-Export enthält 9.997 Zeilen. Die drei zusätzlichen Zeilen konnten wir keinem konkreten Verkauf zuordnen.
 
-## Analyse nachvollziehen
-
-Öffne die [Unicorn-Story](https://public.tableau.com/views/Unicorn_17537098370850/Unicorn) und folge der Präsentation vom Gesamtverlust im Dezember 2018 über das Kundensegment bis zu den Positionen mit mehr als 40 % Rabatt. Das [Handout der Gruppe](presentation/handout/Unicorn_Handout.pdf) fasst die Befunde zusammen. Beides lässt sich im Browser ansehen.
-
-Wer über die Projektdateien aus dem Kurs verfügt, kann die lokale Tableau-Datenbasis unter `data/processed/Unicorn_for_Tableau.csv` ablegen und in Tableau über **Verbinden → Textdatei** öffnen. Für die exakte Wiederholung wird die bearbeitete Kursfassung benötigt. Der verlinkte Superstore-Beispieldatensatz veranschaulicht die zugrunde liegende Datenstruktur.
-
-[![Vorschau der Gruppenpräsentation zur Profitanalyse](results/figures/tableau-story.png)](https://public.tableau.com/views/Unicorn_17537098370850/Unicorn)
+Die Story und das Handout lassen sich im Browser ansehen. Wer die verwendete Datei `Unicorn_for_Tableau.csv` hat, kann sie lokal unter `data/processed/` ablegen und in Tableau über **Verbinden → Textdatei** öffnen. Für eine eigene Analyse eignet sich auch das verlinkte Superstore-Beispiel. Die Ergebnisse können wegen der bearbeiteten Datenfassung abweichen.
