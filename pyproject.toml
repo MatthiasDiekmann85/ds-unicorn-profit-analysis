@@ -1,0 +1,42 @@
+[project]
+name = "ds-unicorn-projekt"
+version = "0.1.0"
+requires-python = "==3.11.16"
+dependencies = [
+    "google-auth==2.38.0",
+    "gspread==6.2.1",
+    "gspread-dataframe==4.0.0",
+    "numpy==2.0.2",
+    "pandas==2.2.2",
+    "psycopg2-binary==2.9.10",
+    "sqlalchemy==2.0.39",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel==6.29.5",
+    "nbclient==0.10.2",
+]
+
+[tool.uv]
+package = false
+python-preference = "only-managed"
+# Weitere im Export-Notebook dokumentierte Abhängigkeiten der Kursumgebung.
+constraint-dependencies = [
+    "cachetools==5.5.2",
+    "certifi==2025.7.14",
+    "charset-normalizer==3.4.2",
+    "google-auth-oauthlib==1.2.2",
+    "idna==3.10",
+    "oauthlib==3.3.1",
+    "pyasn1==0.6.1",
+    "pyasn1-modules==0.4.2",
+    "python-dateutil==2.9.0.post0",
+    "pytz==2025.2",
+    "requests==2.32.3",
+    "requests-oauthlib==2.0.0",
+    "rsa==4.9.1",
+    "six==1.17.0",
+    "tzdata==2025.2",
+    "urllib3==2.5.0",
+]

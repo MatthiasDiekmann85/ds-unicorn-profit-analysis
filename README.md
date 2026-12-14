@@ -25,3 +25,18 @@ Bei hohen Rabatten sollte der Vertrieb bereits im Angebot sehen, welcher Gewinn 
 Wir haben eine bearbeitete Fassung des [Tableau-Beispieldatensatzes Sample – Superstore](https://help.tableau.com/current/pro/desktop/en-gb/find_good_datasets.htm) ausgewertet. Die Beträge oben beruhen auf den 9.994 Verkaufspositionen in Tableau und der Tabellenkalkulation. Der SQL-Export enthält 9.997 Zeilen. Die drei zusätzlichen Zeilen konnten wir keinem konkreten Verkauf zuordnen.
 
 Die Story und das Handout lassen sich im Browser ansehen. Wer die verwendete Datei `Unicorn_for_Tableau.csv` hat, kann sie lokal unter `data/processed/` ablegen und in Tableau über **Verbinden → Textdatei** öffnen. Für eine eigene Analyse eignet sich auch das verlinkte Superstore-Beispiel. Die Ergebnisse können wegen der bearbeiteten Datenfassung abweichen.
+
+## Python-Umgebung für die Kursnotebooks
+
+Mit `uv sync --locked` lässt sich die Umgebung für Python 3.11.16 einrichten. Für Jupyter registriert `uv run --locked python -m ipykernel install --user --name ds_unicorn_projekt --display-name "DS_Unicorn_Projekt (Python 3.11.16)"` den Projektkernel.
+
+| Komponente | Lokale Version | Bezug zur Kursumgebung |
+| --- | --- | --- |
+| Python | 3.11.16 | 3.11 belegt, Patchstand als Näherung |
+| pandas / NumPy | 2.2.2 / 2.0.2 | Belegt durch die Installationsausgabe im Export-Notebook |
+| gspread / gspread-dataframe | 6.2.1 / 4.0.0 | Belegt |
+| google-auth / requests | 2.38.0 / 2.32.3 | Belegt |
+| SQLAlchemy / psycopg2-binary | 2.0.39 / 2.9.10 | Näherung für SQL-Zugriff und PostgreSQL-Treiber |
+| ipykernel / nbclient | 6.29.5 / 0.10.2 | Näherung für den lokalen Kernel und die Ausführung von Prüfkopien |
+
+Weitere belegte Paketstände aus dem Notebook sind in `pyproject.toml` festgelegt. Für den Export verwendet das Kursnotebook die Google-Colab-Laufzeit mit Drive und Google Sheets. Die SQL-Abfragen benötigen Zugang zur Kursdatenbank. Für lokale Prüfungen eine separate Notebook-Kopie verwenden.
