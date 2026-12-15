@@ -1,9 +1,11 @@
 /data/extracts/
 /docs/review/
-/notebooks/Unicorn_Export.ipynb
-/archive/notebooks/Erster_Versuch.ipynb
-/archive/
-/notebooks/
+/archive/*
+!/archive/notebooks/
+/archive/notebooks/*
+!/archive/notebooks/Erster_Versuch.ipynb
+/notebooks/*
+!/notebooks/Unicorn_Export.ipynb
 /presentation/tableau/
 /presentation/handout/*.docx
 /data/processed/
@@ -11,6 +13,7 @@
 /results/spreadsheets/
 .env
 .env.*
+!/.env.example
 *.pem
 *.p12
 *.pfx
