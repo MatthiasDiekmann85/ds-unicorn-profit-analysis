@@ -39,13 +39,4 @@ Zum Lesen der gespeicherten Ergebnisse ist kein Datenbankzugang erforderlich. F�
 
 Mit `uv sync --locked` lässt sich die Umgebung für Python 3.11.16 einrichten. Für Jupyter registriert `uv run --locked python -m ipykernel install --user --name ds_unicorn_projekt --display-name "DS_Unicorn_Projekt (Python 3.11.16)"` den Projektkernel.
 
-| Komponente | Lokale Version | Bezug zur Kursumgebung |
-| --- | --- | --- |
-| Python | 3.11.16 | 3.11 belegt, Patchstand als Näherung |
-| pandas / NumPy | 2.2.2 / 2.0.2 | Belegt durch die Installationsausgabe im Export-Notebook |
-| gspread / gspread-dataframe | 6.2.1 / 4.0.0 | Belegt |
-| google-auth / requests | 2.38.0 / 2.32.3 | Belegt |
-| SQLAlchemy / psycopg2-binary | 2.0.39 / 2.9.10 | Näherung für SQL-Zugriff und PostgreSQL-Treiber |
-| ipykernel / nbclient | 6.29.5 / 0.10.2 | Näherung für den lokalen Kernel und die Ausführung von Prüfkopien |
-
-Weitere belegte Paketstände aus dem Notebook sind in `pyproject.toml` festgelegt. Für den Export verwendet das Kursnotebook die Google-Colab-Laufzeit mit Drive und Google Sheets. Die SQL-Abfragen benötigen Zugang zur Kursdatenbank. Für lokale Prüfungen eine separate Notebook-Kopie verwenden.
+Für den Export verwendet das Kursnotebook die Google-Colab-Laufzeit mit Drive und Google Sheets. Die SQL-Abfragen benötigen Zugang zur Kursdatenbank. Für lokale Prüfungen eine separate Notebook-Kopie verwenden.
